@@ -1,2 +1,2 @@
 # devops-netology
-Repository for netology
+This is my DevOps Netology repository.
